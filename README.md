@@ -1,2 +1,0 @@
-# Flash-arb-bot
-Test
